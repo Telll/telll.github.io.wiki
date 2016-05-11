@@ -2,7 +2,7 @@
 Thanks for using our products and services (“Services”). The Services are provided by Telll Inc. (“Telll”), located at Miami, FL, United States.
 
 By using our Services, you are agreeing to these terms. Please read them carefully.
-Our Services are very diverse, so sometimes additional terms or product requirements may apply (documents to be done). Additional terms will be available with the relevant Services, and those additional terms become part of your agreement with us if you use those Services.
+Our Services are very diverse, so sometimes additional terms or product requirements may apply. Additional terms will be available with the relevant Services, and those additional terms become part of your agreement with us if you use those Services.
 
 ##Using our Services
 You must follow any policies made available to you within the Services.
